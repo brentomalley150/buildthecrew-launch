@@ -59,7 +59,11 @@ for(h=0;h<i.length;h++)g(b,i[h]);var j="set set_once union unset remove delete".
     var store = /apps\.apple\.com/.test(href) ? 'App Store'
       : /play\.google\.com/.test(href) ? 'Google Play' : null;
     if (!store) return;
-    mp.track('Get the app tapped', {
+    // Look it up now: the loader's placeholder is replaced by the real library
+    // once it loads, and calls on the old placeholder are silently dropped.
+    var live = window.mixpanel;
+    if (!live || typeof live.track !== 'function') return;
+    live.track('Get the app tapped', {
       page: page,
       store: store,
       link_text: (a.textContent || a.getAttribute('aria-label') || '').trim().slice(0, 60),
