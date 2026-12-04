@@ -44,7 +44,10 @@
   .nav-links a:hover { color: var(--ink); }
   .nav-links .cta { background: var(--coral); color: #fff; font-weight: 600; padding: 9px 18px; border-radius: 999px; }
   .nav-links .cta:hover { background: var(--coral-dark); color: #fff; }
+  .nav .brand, .nav-links a { white-space: nowrap; }
+  @media (max-width: 860px) { .nav-links { gap: 15px; font-size: 14px; } .nav-links .cta { padding: 8px 14px; } }
   @media (max-width: 700px) { .nav-links a:not(.cta) { display: none; } }
+  @media (max-width: 360px) { .brand { gap: 8px; font-size: 16px; } .nav .container { gap: 10px; } }
 
   /* Buttons */
   .btn { display: inline-flex; align-items: center; gap: 8px; background: var(--coral); color: #fff; text-decoration: none; font-weight: 600; font-size: 16px; padding: 14px 28px; border-radius: 999px; transition: background .15s, transform .15s; }
