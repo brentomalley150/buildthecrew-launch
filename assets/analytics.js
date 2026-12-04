@@ -46,7 +46,6 @@ for(h=0;h<i.length;h++)g(b,i[h]);var j="set set_once union unset remove delete".
     '/terms-of-service/': 'Terms of service',
     '/p/PCS26/': 'PCS26 pilot',
     '/p/home-preview/': 'Home header feedback',
-    '/p/home-v2/': 'Home (v2 draft)',
   };
   var page = NAMES[path] || path;
 
